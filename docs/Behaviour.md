@@ -72,6 +72,7 @@ The namespace `urn:x-nmos:tag:user:` is defined and included in the [Tags regist
 API implementations MUST support read-write for tags in this namespace, subject to any internal limitations.
 
 Tags in other namespaces can be read-write or read-only.
+These can also be listed in the [Tags register](https://specs.amwa.tv/nmos-parameter-registers/branches/main/tags/) of the NMOS Parameter Registers.
 
 ## Read-Only Tags
 
