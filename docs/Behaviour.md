@@ -72,6 +72,7 @@ The namespace `urn:x-nmos:tag:user:` is defined and included in the [Tags regist
 API implementations MUST support read-write for tags in this namespace, subject to any internal limitations.
 
 Tags in other namespaces can be read-write or read-only.
+These can also be listed in the [Tags register](https://specs.amwa.tv/nmos-parameter-registers/branches/main/tags/) of the NMOS Parameter Registers.
 
 ## Read-Only Tags
 
@@ -126,6 +127,9 @@ The API implementation MUST persist updates to the annotation properties for the
 
 The lifetime of a resource ends when the API implementation intends not to use its ID again.
 If the implementation removes the resource from the API, for example when switching away from its current operating profile, but can reinstate the resource with the same ID later, for example as a result of switching back to that operating profile, the lifetime of the resource has not ended and the annotation properties MUST be persisted.
+
+Note: An API implementation might persist annotations in non-volatile memory that supports a limited number of writes.
+Such an implementation can reduce the number of writes, for example by delaying writes so that it can combine updates made in quick succession, and can reject updates it cannot persist as described in the [Additional Limitations](#additional-limitations) section.
 
 [BCP-002-01]: https://specs.amwa.tv/bcp-002-01 "BCP-002-01 Natural Grouping of NMOS Resources"
 [BCP-002-02]: https://specs.amwa.tv/bcp-002-02 "BCP-002-02 NMOS Asset Distinguishing Information"
