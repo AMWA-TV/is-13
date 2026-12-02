@@ -8,7 +8,7 @@ When this API is used alongside IS-04 in a deployment, the IS-04 APIs SHOULD be 
 
 ## Discovery
 
-The Annotation API SHOULD be advertised as a 'service' endpoint under an IS-04 NMOS Node in the `services` array.
+The Annotation API MUST be advertised as a 'service' endpoint under an IS-04 NMOS Node in the `services` array.
 Control interfaces can identify all Nodes which implement the Annotation API by a `type` Uniform Resource Name (URN) having the base `urn:x-nmos:service:annotation` followed by a `/` character and the API version.
 The associated `href` is the URL of the Annotation API base resource.
 
